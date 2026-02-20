@@ -1,0 +1,19 @@
+# Environment & API
+python-dotenv
+openai
+
+# Document Processing
+pymupdf
+python-magic
+
+# Data Handling & Export
+pandas
+openpyxl
+numpy
+
+# Image/OCR (If you plan to use Vision features)
+pillow
+
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
